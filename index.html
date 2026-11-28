@@ -57,6 +57,23 @@ li::before{content:"";position:absolute;left:0;top:.95em;width:8px;height:3px;ba
 footer{padding:26px 0;color:var(--muted);font-size:14px;text-align:center;background:#000}
 @media(max-width:640px){nav{display:none}header img{width:76px;height:76px}.brand span{font-size:17px}ul{columns:1}.ph.big{grid-column:auto;aspect-ratio:4/3}section{padding:56px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+.ph img { cursor: zoom-in; }
+#lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-out;
+}
+#lightbox.aberto { display: flex; }
+#lightbox img {
+  max-width: 92%;
+  max-height: 92%;
+  border-radius: 8px;
+}
 </style>
 </head>
 <body>
@@ -135,5 +152,6 @@ footer{padding:26px 0;color:var(--muted);font-size:14px;text-align:center;backgr
 </section>
 </main>
 <footer>© STZ Comunicação Visual</footer>
+<div id="lightbox"><img src="" alt="Foto ampliada"></div>
 </body>
 </html>
