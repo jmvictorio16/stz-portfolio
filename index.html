@@ -153,5 +153,20 @@ footer{padding:26px 0;color:var(--muted);font-size:14px;text-align:center;backgr
 </main>
 <footer>© STZ Comunicação Visual</footer>
 <div id="lightbox"><img src="" alt="Foto ampliada"></div>
+<script>
+(function () {
+  var box = document.getElementById('lightbox');
+  var big = box.querySelector('img');
+  document.querySelectorAll('.ph img').forEach(function (img) {
+    img.addEventListener('click', function () {
+      big.src = img.src;
+      box.classList.add('aberto');
+    });
+  });
+  box.addEventListener('click', function () {
+    box.classList.remove('aberto');
+  });
+})();
+</script>
 </body>
 </html>
